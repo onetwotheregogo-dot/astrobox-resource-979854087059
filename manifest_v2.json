@@ -1,0 +1,45 @@
+{
+  "item": {
+    "id": "979854087059",
+    "restype": "watchface",
+    "name": "潮汐 · TIDE",
+    "description": "潮汐（TIDE）是一款为小米手环设计的免费动态数字表盘，将液态玻璃（Liquid Glass）效果融入大号时间数字。三层波浪从数字背后缓缓流过，当浪尖穿过数字时，水面在透明笔画里轻轻弯折，边缘的高光也随波纹移动。\n\n表盘用海面的高度显示剩余电量。充电时潮水逐渐上涨，电量消耗时水位慢慢回落。上排显示小时，下排显示分钟，两排数字始终位于波浪前方，即使满电时水位升至顶部，也不会遮住时间。\n\n亮屏时双击时间区域，即可在冰川蓝、极光紫、樱花粉、落日橙、翡翠绿和液态银六种配色间循环切换。从清透的蓝色海浪到温暖的落日色调，每种配色都能看到玻璃数字随水面变化的折射效果。\n\n顶部显示电量百分比、星期和日期，底部显示当天步数和步数目标进度条。支持息屏显示（AOD），低亮状态下仅保留数字时间和一道静态波纹。",
+    "preview": [
+      "media/六套配色.png",
+      "media/08-知识产权声明.png",
+      "media/截屏2026-12-26 18.23.43.png"
+    ],
+    "icon": "media/icon-1024.webp",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "bandbbs_5271996",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.1",
+      "file_name": "downloads/Tide_Band10.face",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "0.0.1",
+      "file_name": "downloads/Tide_Band10.face",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "0.0.1",
+      "file_name": "downloads/Tide_Band10.face",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "0.0.1",
+      "file_name": "downloads/Tide_Band10.face",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
